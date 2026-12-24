@@ -1,0 +1,9 @@
+bin/
+obj/
+.vs/
+*.user
+*.db
+oyun_log.txt
+Oyun/
+g6parca_*
+deneme.txt

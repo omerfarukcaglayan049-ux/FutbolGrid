@@ -1,0 +1,85 @@
+# Öneri listesi için ek futbolcu isimleri (soru dosyasındaki tüm oyuncular zaten otomatik eklenir).
+# Her satıra bir isim. Bu isimler yanıltıcı seçenek olarak da öneri listesinde görünür.
+Pelé
+Zico
+Sócrates
+Bebeto
+Rui Costa
+Eusébio
+Francesco Totti
+Daniele De Rossi
+Zlatan Ibrahimović
+Erling Haaland
+Harry Kane
+Mohamed Salah
+Robert Lewandowski
+Son Heung-min
+Hakim Ziyech
+Achraf Hakimi
+Victor Osimhen
+Dries Mertens
+Edin Džeko
+Miralem Pjanić
+Arjen Robben
+Franck Ribéry
+Gareth Bale
+George Weah
+Yaya Touré
+Kolo Touré
+Pavel Nedvěd
+Andriy Shevchenko
+Hristo Stoichkov
+Gheorghe Hagi
+Gheorghe Popescu
+Jay-Jay Okocha
+Marek Hamšík
+Frank Lampard
+John Terry
+Ashley Cole
+Jamie Vardy
+Bukayo Saka
+Declan Rice
+Phil Foden
+Kevin Mirallas
+Mesut Özil
+Gökhan İnler
+Jardel
+Alex Telles
+Dušan Tadić
+Edin Višća
+Mauro Icardi
+Dries Mertens
+Hakan Arıkan
+Volkan Babacan
+Cengiz Ünder
+Ozan Kabak
+Çağlar Söyüncü
+Zeki Çelik
+Orkun Kökçü
+Salih Özcan
+Kenan Karaman
+Enes Ünal
+Bertuğ Yıldırım
+Mesut Bakkal
+Mert Günok
+Altay Bayındır
+Luka Jović
+Sergej Milinković-Savić
+Jan Oblak
+Koke
+Saúl Ñíguez
+Fernando Llorente
+Iago Aspas
+Rodri
+Mikel Oyarzabal
+Nico Williams
+Martin Ødegaard
+Bruno Guimarães
+Lucas Paquetá
+Richarlison
+Antony
+Federico Valverde
+Darwin Núñez
+Edinson Cavani
+Diego Forlán
+Diego Godín
